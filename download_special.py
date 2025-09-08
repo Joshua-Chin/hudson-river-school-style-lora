@@ -21,7 +21,7 @@ SPECIAL_IMAGE_URLS = {
     # "Approaching_Thunder_Storm": "https://upload.wikimedia.org/wikipedia/commons/c/c1/Approaching_Thunder_Storm_MET_DP248013.jpg",
 }
 
-OUTPUT_DIR = Path("data")
+OUTPUT_DIR = Path("images")
 
 
 def download_special(url_dict: dict[str, str], output_dir: Path, prefix='standout_', verbose: bool=True):

@@ -7,7 +7,7 @@ import requests
 
 
 DATA_DIR = Path('opendata/data/')
-IMAGE_OUTPUT_DIR = Path('data')
+IMAGE_OUTPUT_DIR = Path('images')
 
 HUDSON_RIVER_ARTISTS = [
     "Thomas Cole",
@@ -170,6 +170,5 @@ if __name__ == '__main__':
     hudson_river_df = find_hudson_river_school_by_artist(dfs)
     print(f"Found {len(hudson_river_df)} paintings by Hudson River School artists.")
     
-    output_dir = IMAGE_OUTPUT_DIR / 'hudson_river_school_paintings'
-    print(f"\n--- Downloading {len(hudson_river_df)} images to '{output_dir}' ---")
-    download_images(hudson_river_df, output_dir)
+    print(f"\n--- Downloading {len(hudson_river_df)} images to '{IMAGE_OUTPUT_DIR}' ---")
+    download_images(hudson_river_df, IMAGE_OUTPUT_DIR)
