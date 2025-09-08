@@ -110,7 +110,7 @@ def find_hudson_river_school_by_artist(dfs):
     
     return results.drop_duplicates()
 
-def download_images(results_df, output_dir, verbose=True):
+def download_images(results_df, output_dir: Path, verbose: bool=True):
     """
     Downloads all images from a results DataFrame.
 
@@ -137,12 +137,16 @@ def download_images(results_df, output_dir, verbose=True):
         # Construct a URL for an image
         image_url = f"{base_url}/full/max/0/default.jpg"
         
+        filename = f"object_{object_id}.jpg"
+        filepath = output_dir / filename
+        if filepath.exists():
+            if verbose:
+                print(f"({index + 1}/{total_images}) Skipping {filename} because it already exists")
+            continue
+
         try:
             response = requests.get(image_url, stream=True)
             response.raise_for_status()
-
-            filename = f"object_{object_id}.jpg"
-            filepath = output_dir / filename
 
             with open(filepath, 'wb') as out_file:
                 shutil.copyfileobj(response.raw, out_file)
@@ -159,7 +163,7 @@ def download_images(results_df, output_dir, verbose=True):
 
 
 if __name__ == '__main__':
-    print("--- Loading data files ---")
+    print("--- Loading data files from NGA ---")
     dfs = load_data(DATA_DIR, REQUIRED_FILES)
     
     print("\n--- Finding URLs for Hudson River School Paintings by Artist ---")
