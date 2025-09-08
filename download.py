@@ -36,7 +36,15 @@ SKIP_OBJECT_IDS = {
     61244,  # Image is a close up of an orchid and bird
     93464,  # Image is still life of an orchid
     123386, # Image is still life
-    177779, # Image is not rectangular
+    177779, # Image is not rectangular,
+    # No captions
+    73436,
+    101282,
+    106485,
+    166502,
+    178026,
+    195026,
+    195077,
 }
 
 def load_data(data_dir, required_files):
