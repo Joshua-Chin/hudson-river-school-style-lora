@@ -1,0 +1,4 @@
+[submodule "opendata"]
+	path = opendata
+	url = git@github.com:NationalGalleryOfArt/opendata.git
+	shallow = true
