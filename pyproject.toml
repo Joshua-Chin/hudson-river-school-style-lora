@@ -1,0 +1,26 @@
+[build-system]
+requires = ["setuptools"]
+build-backend = "setuptools.build_meta"
+
+[project]
+name = "hudson_river_style_lora"
+version = "0.1.0"
+description = "A Flux LoRA for the Hudson River School artstyle"
+license = "apache-2.0"
+dependencies = [
+    # ML & Compute libraries
+    "numpy",
+    "pandas",
+
+    # Notebook & Visualization
+    "jupyter",
+    "matplotlib",
+    "seaborn",
+
+    # Utilties
+    "tqdm",
+    "requests",
+]
+
+[tool.setuptools.packages]
+packages = []
