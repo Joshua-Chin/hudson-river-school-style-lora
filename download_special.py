@@ -18,7 +18,7 @@ SPECIAL_IMAGE_URLS = {
     "Heart_Of_The_Andes": "https://upload.wikimedia.org/wikipedia/commons/7/78/Church_Heart_of_the_Andes.jpg",
     "Among_The_Sierra_Nevada_Mountains": "https://upload.wikimedia.org/wikipedia/commons/5/5f/Bierstadt_-_Among_the_Sierra_Nevada_Mountains_-_1868.jpg",
     "Kindred_Spirits": "https://upload.wikimedia.org/wikipedia/commons/9/9e/Asher_Durand_Kindred_Spirits.jpg",
-    "Approaching_Thunder_Storm": "https://upload.wikimedia.org/wikipedia/commons/c/c1/Approaching_Thunder_Storm_MET_DP248013.jpg",
+    # "Approaching_Thunder_Storm": "https://upload.wikimedia.org/wikipedia/commons/c/c1/Approaching_Thunder_Storm_MET_DP248013.jpg",
 }
 
 OUTPUT_DIR = Path("data")
