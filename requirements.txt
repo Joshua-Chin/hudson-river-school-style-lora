@@ -1,0 +1,3 @@
+# For downloading and handling data
+pandas
+requests
