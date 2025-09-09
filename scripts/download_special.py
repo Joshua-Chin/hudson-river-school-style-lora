@@ -7,11 +7,6 @@ import requests
 
 # --- Configuration ---
 
-HEADERS = {
-    'User-Agent': 'Mozilla/5.0 (Windows NT 10.0; Win64; x64) AppleWebKit/537.36 (KHTML, like Gecko) Chrome/91.0.4472.124 Safari/537.36'
-}
-
-
 # Dictionary of the five standout works and their high-resolution URLs
 SPECIAL_IMAGE_URLS = {
     "The_Oxbow": "https://upload.wikimedia.org/wikipedia/commons/b/b1/Cole_Thomas_The_Oxbow_%28The_Connecticut_River_near_Northampton_1836%29.jpg",
@@ -21,8 +16,12 @@ SPECIAL_IMAGE_URLS = {
     # "Approaching_Thunder_Storm": "https://upload.wikimedia.org/wikipedia/commons/c/c1/Approaching_Thunder_Storm_MET_DP248013.jpg",
 }
 
-OUTPUT_DIR = Path("images")
+PROJECT_PATH = Path(__file__).parent.parent
+OUTPUT_DIR = PROJECT_PATH / "images"
 
+HEADERS = {
+    'User-Agent': 'Mozilla/5.0 (Windows NT 10.0; Win64; x64) AppleWebKit/537.36 (KHTML, like Gecko) Chrome/91.0.4472.124 Safari/537.36'
+}
 
 def download_special(url_dict: dict[str, str], output_dir: Path, prefix='standout_', verbose: bool=True):
     """

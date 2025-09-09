@@ -5,9 +5,9 @@ import time
 import pandas as pd
 import requests
 
-
-DATA_DIR = Path('opendata/data/')
-IMAGE_OUTPUT_DIR = Path('images')
+PROJECT_PATH = Path(__file__).parent.parent
+DATA_DIR = PROJECT_PATH / 'opendata' / 'data'
+IMAGE_OUTPUT_DIR = PROJECT_PATH / 'images'
 
 HUDSON_RIVER_ARTISTS = [
     "Thomas Cole",
