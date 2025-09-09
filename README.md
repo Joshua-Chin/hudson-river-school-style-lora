@@ -33,8 +33,8 @@ This repository is structured to allow for the full reproduction of the training
 First, clone this repository. Note that it uses a git submodule to include the NGA's open data project.
 
 ```bash
-git clone [your-github-repo-url]
-cd [repo-name]
+git clone git@github.com:Joshua-Chin/hudson-river-school-style-lora.git
+cd hudson-river-school-style-lora
 ```
 
 **2. Initialize the Submodule**
