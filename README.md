@@ -63,7 +63,7 @@ python scripts/download_special.py
 This will create the `images/` folders. The corresponding captions are already included in this repository in the `captions/` folder.
 
 **5. Run the Training**
-The exact configuration used for the final training run is saved in `training_runs/1/config.yaml`. This can be used with the [ostris/ai-toolkit](https://github.com/ostris/ai-toolkit) to launch the training job. To create the dataset, copy the contents of the `images/` and `captions/` folders into a `datasets/` sub-folder.
+The exact configuration used for the final training run is saved in `training_runs/1/config.yaml`. This can be used with the [ostris/ai-toolkit](https://github.com/ostris/ai-toolkit) to launch the training job. To create the dataset, copy the contents of the `images/` and `captions/` folders into a `datasets/` sub-folder. The LoRA on Hugging Face was trained on a RTX 5090.
 
 ## Methodology
 
