@@ -1,7 +1,7 @@
 ---
 job: "extension"
 config:
-  name: "my_first_lora_v1"
+  name: "hudson-river-school-style-lora"
   process:
     - type: "ui_trainer"
       training_folder: "/app/ai-toolkit/output"
